@@ -1,0 +1,45 @@
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #1e3a8a;
+}
+
+.skill {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 12px;
+  background: #2563eb;
+  color: white;
+  border-radius: 15px;
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  margin-bottom:30px;
+}
+
+.profile-pic{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #d1d5db;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+h1{
+  margin:0;
+  font-size:42px;
+}
+
+h3{
+  margin-top:10px;
+  color:#555;
+}
